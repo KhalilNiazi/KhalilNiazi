@@ -1,9 +1,9 @@
 <div align="center">
-<h1>Muhammad Khalil Akbar Khan</h1>
+<h1>M Khalil Akbar Khan</h1>
 <p><b>Software Developer | Web, Mobile, and Business Systems</b></p>
 <p><a href="https://www.linkedin.com/in/m-khalil-akbar-khan">LinkedIn</a> | <a href="mailto:mkhalilakbarkhan@gmail.com">Email</a> | <a href="https://khalil-akbar.vercel.app/">Portfolio</a></p>
 <p>Full-stack and Android developer building web applications, mobile apps, and CRM automation.</p>
-  <img src="./metrics-overview.svg" alt="GitHub overview" width="100%">
+  <img src="./metrics-overview.svg" alt="GitHub overview" width="480">
 </div>
 
 ## GitHub Insights
