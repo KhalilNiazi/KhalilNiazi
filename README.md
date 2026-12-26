@@ -1,58 +1,142 @@
-<div align="center">
-<h1>M Khalil Akbar Khan</h1>
-<p><b>Software Developer | Web, Mobile, and Business Systems</b></p>
-<p><a href="https://www.linkedin.com/in/m-khalil-akbar-khan">LinkedIn</a> | <a href="mailto:mkhalilakbarkhan@gmail.com">Email</a> | <a href="https://khalil-akbar.vercel.app/">Portfolio</a></p>
-<p>Full-stack and Android developer building web applications, mobile apps, and CRM automation.</p>
-  <img src="./metrics-overview.svg" alt="GitHub overview" width="480">
-</div>
+<a href="https://mkhalilakbarkhan.knsolution.org">
+  <img src="./banner.png" alt="Muhammad Khalil Akbar Khan, software developer: web apps, POS systems and HubSpot CRM" width="100%">
+</a>
 
-## GitHub Insights
+<br>
 
 <p align="center">
-  <img src="./metrics-languages.svg" alt="Most used languages" width="49%">
-  <img src="./metrics-achievements.svg" alt="Achievements" width="49%">
+  <a href="https://mkhalilakbarkhan.knsolution.org"><img src="https://img.shields.io/badge/Portfolio-C0421B?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://knsolution.org"><img src="https://img.shields.io/badge/KN_Solution-0C0C0C?style=for-the-badge" alt="KN Solution"></a>
+  <a href="https://www.linkedin.com/in/m-khalil-akbar-khan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.fiverr.com/mkhalil_akbar"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge" alt="Fiverr"></a>
+  <a href="mailto:mkhalilakbarkhan@gmail.com"><img src="https://img.shields.io/badge/Email-5C5C5C?style=for-the-badge" alt="Email"></a>
 </p>
+
+## Hi, I'm Khalil 👋
+
+I build software that businesses use every day: **web apps, POS and billing systems, Android apps and HubSpot CRM integrations**. Many of my projects replace paper, Excel or a tool that didn't fit, and some keep working when the internet doesn't.
+
+- 🏢 Founder of [**KN Solution**](https://knsolution.org), a software studio for clinics, shops and wholesalers
+- 🎓 Studying Business & Information Technology at **UET Lahore**
+- 🤝 Open to **freelance projects, internships and developer roles**
+
+## What I build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧾 POS and billing</h3>
+      <p>Offline-first billing in English and Urdu, with barcode scanning, stock, customer ledgers and receipt printing.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Web apps</h3>
+      <p>Online stores, dashboards and custom systems built around the way a business already works.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Android apps</h3>
+      <p>Java and Kotlin apps with offline storage, cloud sync, push notifications and backup.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 CRM and automation</h3>
+      <p>HubSpot pipelines, lead scoring and multilingual emails, connected to WhatsApp, LINE and WeChat.</p>
+    </td>
+  </tr>
+</table>
+
+## Selected work
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **Beverage distribution system** | POS and CRM with 11 modules: deliveries, stock, daily closing and customer ledgers | Web app, role-based access |
+| **Bilingual wholesale POS** | Offline billing in English and Urdu, barcode scanning and printable statements | React, TypeScript, Express |
+| **Wholesale Android POS** | Billing app with Urdu receipts, notifications and Google Drive backup | Java, Room, Retrofit, FCM |
+| **Clinic CRM integration** | Lead scoring, pipelines and multilingual emails with chat app connections | HubSpot |
+| **Sneaker store** | E-commerce with Meta catalog and Google Merchant Center sync | TanStack Start, Supabase |
+| **Restaurant web apps** | Digital menus with WhatsApp ordering and GPS checkout | PWA |
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **Invoice app** | Creates PDF invoices from HubSpot data, deployed on AWS EC2 | Node.js, Express, HubSpot API |
+| **Android security app** | Built for GrapheneOS, including reboot and Direct Boot fixes | Android |
+| **BillEase** | Invoicing for small businesses, online and offline | Java, SQL, Google Sheets API |
+
+</details>
+
+<p><a href="https://mkhalilakbarkhan.knsolution.org/#projects"><b>Read the case studies on my portfolio →</b></a></p>
+
+## Tech stack
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-0C0C0C?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript">
+      <img src="https://img.shields.io/badge/JavaScript-0C0C0C?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+      <img src="https://img.shields.io/badge/Java-0C0C0C?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java">
+      <img src="https://img.shields.io/badge/Kotlin-0C0C0C?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin">
+      <img src="https://img.shields.io/badge/PHP-0C0C0C?style=flat-square&logo=php&logoColor=8892BF" alt="PHP">
+      <img src="https://img.shields.io/badge/C++-0C0C0C?style=flat-square&logo=cplusplus&logoColor=659AD2" alt="C++">
+      <img src="https://img.shields.io/badge/C%23-0C0C0C?style=flat-square" alt="C#">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-0C0C0C?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+      <img src="https://img.shields.io/badge/Vite-0C0C0C?style=flat-square&logo=vite&logoColor=BD34FE" alt="Vite">
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0C0C0C?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS">
+      <img src="https://img.shields.io/badge/Node.js-0C0C0C?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+      <img src="https://img.shields.io/badge/Express-0C0C0C?style=flat-square&logo=express&logoColor=white" alt="Express">
+      <img src="https://img.shields.io/badge/WordPress-0C0C0C?style=flat-square&logo=wordpress&logoColor=3FA9E0" alt="WordPress">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Firebase-0C0C0C?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase">
+      <img src="https://img.shields.io/badge/Supabase-0C0C0C?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase">
+      <img src="https://img.shields.io/badge/MySQL-0C0C0C?style=flat-square&logo=mysql&logoColor=5D9CC4" alt="MySQL">
+      <img src="https://img.shields.io/badge/SQLite-0C0C0C?style=flat-square&logo=sqlite&logoColor=5FB3E4" alt="SQLite">
+      <img src="https://img.shields.io/badge/MongoDB-0C0C0C?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB">
+    </td>
+  </tr>
+  <tr>
+    <td><b>CRM and cloud</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HubSpot-0C0C0C?style=flat-square&logo=hubspot&logoColor=FF7A59" alt="HubSpot">
+      <img src="https://img.shields.io/badge/AWS-0C0C0C?style=flat-square" alt="AWS">
+      <img src="https://img.shields.io/badge/Google_Cloud-0C0C0C?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud">
+      <img src="https://img.shields.io/badge/Vercel-0C0C0C?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+      <img src="https://img.shields.io/badge/Cloudflare-0C0C0C?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-0C0C0C?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+      <img src="https://img.shields.io/badge/GitHub_Actions-0C0C0C?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
+      <img src="https://img.shields.io/badge/Postman-0C0C0C?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman">
+      <img src="https://img.shields.io/badge/Figma-0C0C0C?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma">
+    </td>
+  </tr>
+</table>
+
+## GitHub activity
+
 <p align="center">
   <img src="./metrics-calendar.svg" alt="Contribution calendar" width="49%">
-  <img src="./metrics-habits.svg" alt="Coding habits" width="49%">
+  <img src="./metrics-languages.svg" alt="Most used languages" width="49%">
 </p>
 
-## Projects
+---
 
-| Project | Description |
-|---|---|
-| **Sneaker e-commerce platform** | TanStack Start and Supabase store with Meta catalog and Google Merchant Center sync |
-| **Restaurant web apps** | Digital menus and PWAs with WhatsApp ordering and GPS checkout |
-| **Wholesale POS and Android app** | Offline-first billing in English and Urdu, barcode scanning, customer ledgers, and printable statements (React, TypeScript, Express) |
-| **Beverage distribution system** | Web-based POS and CRM with 11 modules covering deliveries, stock, daily closing, and customer ledgers |
-| **WholeSale POS** | Java Android app with a web version, Urdu receipt printing, push notifications, and Google Drive backup |
-| **Clinic CRM integration** | HubSpot lead scoring, pipelines, and multilingual emails, with WhatsApp, LINE, and WeChat connections |
-| **Invoice app** | Node.js and Express app using the HubSpot API and PDF generation, deployed on AWS EC2 |
-| **Android security app** | Built for GrapheneOS, including reboot and Direct Boot fixes |
-| **BillEase** | Android invoicing app |
-
-## Technical Skills
-
-**Languages**
-
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white)
-
-**Web**
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat-square&logo=WordPress&logoColor=white)
-
-**Databases and Backend Services**
-
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat-square&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoft%20sql%20server&logoColor=white)
-
-**Cloud and Hosting**
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat-square&logo=netlify&logoColor=%2300C7B7)
-
-**Tools and DevOps**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=flat-square&logo=Meta&logoColor=white)
-
-**Design and Creative**
-
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat-square&logo=adobe&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=flat-square&logo=Adobe%20XD&logoColor=%23FF61F6) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=flat-square&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=flat-square&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=flat-square&logo=Adobe%20Fonts&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat-square&logo=blender&logoColor=white)
+<p align="center">
+  <b>Have a project in mind?</b><br>
+  <a href="https://mkhalilakbarkhan.knsolution.org/#contact">Start a project</a> or email <a href="mailto:mkhalilakbarkhan@gmail.com">mkhalilakbarkhan@gmail.com</a>
+</p>
